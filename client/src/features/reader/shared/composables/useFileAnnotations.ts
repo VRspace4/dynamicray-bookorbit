@@ -1,6 +1,10 @@
 import { computed, ref } from 'vue'
-import type { AnnotationItem, AnnotationListResponse, AnnotationPagePosition, AnnotationPdfPosition } from '@bookorbit/types'
+import type { AnnotationItem, AnnotationListResponse, AnnotationPdfPosition } from '@bookorbit/types'
 import { api, getValidToken } from '@/lib/api'
+
+export interface AnnotationPagePosition {
+  pageIndex: number
+}
 
 export interface FileAnnotationPatch {
   note?: string | null

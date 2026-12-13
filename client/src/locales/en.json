@@ -5282,7 +5282,8 @@
       "cyan": "Cyan",
       "purple": "Purple",
       "gray": "Gray"
-    }
+    },
+    "textUnavailable": "Text not available for this highlight"
   },
   "audit": {
     "pageTitle": "Audit Log",
@@ -12602,8 +12603,20 @@
         "pinHeaderShort": "Pin header",
         "unpinHeaderShort": "Unpin header",
         "moreTools": "More PDF tools",
-        "settings": "PDF settings"
-      }
+        "settings": "PDF settings",
+        "pageLabelDescription": "PDF page label: {label}",
+        "pageLabelRange": "{start}–{end}"
+      },
+      "password": {
+        "title": "Password required",
+        "description": "Enter the document password to open this PDF.",
+        "placeholder": "Document password",
+        "incorrect": "That password did not unlock the PDF.",
+        "unlock": "Unlock"
+      },
+      "openExternalLink": "Open link to {url}",
+      "bookmarksLoadError": "Could not load bookmarks for this PDF.",
+      "loadingBookmarks": "Loading PDF bookmarks"
     },
     "loadingBook": "Loading book…",
     "failedToLoadBook": "Failed to load book",

@@ -59,11 +59,7 @@ registerNativeBackButton(router)
 enableAuthFailureHandler()
 app.mount('#app')
 
-function prefetchPdfReader() {
-  void Promise.all([import('./features/reader/pdf-v4/PdfV4ReaderView.vue'), import('@embedpdf/pdfium/pdfium.wasm?url')]).then(([, wasm]) => {
-    void fetch(wasm.default, { cache: 'force-cache' })
-  })
-}
+import { prefetchPdfReader } from './features/reader/pdf-v4/prefetch-pdf-reader'
 
 const idleWindow = window as Window & { requestIdleCallback?: (callback: () => void, options?: { timeout: number }) => number }
 if (idleWindow.requestIdleCallback) {
